@@ -1,0 +1,6 @@
+{
+  "name": "Urban Mayabazar – Family Bar & Kitchen",
+  "description": "Authentic Telugu-inspired family restaurant, bar, dining, and live music destination near Sagar X Road, L.B. Nagar, Hyderabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

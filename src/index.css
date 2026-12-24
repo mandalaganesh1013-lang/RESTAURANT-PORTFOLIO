@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-telugu: "Noto Sans Telugu", "Plus Jakarta Sans", sans-serif;
+
+  --color-canvas: #0b0a09;
+  --color-surface: #12100e;
+  --color-surface-elevated: #1a1613;
+  --color-terracotta: #c45a32;
+  --color-terracotta-hover: #d4693f;
+  --color-terracotta-deep: #8f3b1e;
+  --color-gold: #d4a95b;
+  --color-gold-soft: #e2c282;
+  --color-cream: #f5efe6;
+  --color-sand: #c8bba8;
+  --color-muted: #9a8e7d;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-canvas);
+    color: var(--color-cream);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: var(--color-canvas);
+    color: var(--color-cream);
+  }
+
+  /* Optical compensation for light typography on dark surfaces */
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+    letter-spacing: -0.01em;
+  }
+
+  /* Subtle dark scrollbars */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0b0a09;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #2f2822;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #c45a32;
+  }
+}
+
+.telugu-pattern-bg {
+  background-image:
+    radial-gradient(circle at 24px 24px, rgba(212, 169, 91, 0.06) 1.5px, transparent 1.6px),
+    radial-gradient(circle at 0px 0px, rgba(196, 90, 50, 0.05) 1px, transparent 1.2px);
+  background-size: 48px 48px;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
